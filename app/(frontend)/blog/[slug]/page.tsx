@@ -135,8 +135,10 @@ export default async function ArticlePage({ params }: Props) {
             src={article.image}
             alt={article.title}
             fill
+            sizes="(min-width: 768px) 768px, 100vw"
             className="object-cover object-top"
-            priority
+            loading="eager"
+            fetchPriority="high"
           />
         </div>
 
@@ -184,6 +186,7 @@ export default async function ArticlePage({ params }: Props) {
                     src={r.image}
                     alt={r.title}
                     fill
+                    sizes="(min-width: 640px) 384px, 100vw"
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                 </div>

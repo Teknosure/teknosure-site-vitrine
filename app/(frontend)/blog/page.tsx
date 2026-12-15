@@ -60,6 +60,9 @@ export default async function BlogPage() {
                 src={featured.image}
                 alt={featured.title}
                 fill
+                sizes="(min-width: 1024px) 40vw, 100vw"
+                loading="eager"
+                fetchPriority="high"
                 className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
               />
               <span className="absolute left-4 top-4 rounded-full bg-[var(--primary)] px-3 py-1 text-xs font-bold text-white shadow">
@@ -104,6 +107,7 @@ export default async function BlogPage() {
                     src={article.image}
                     alt={article.title}
                     fill
+                    sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                 </div>

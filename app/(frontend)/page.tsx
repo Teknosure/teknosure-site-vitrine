@@ -71,10 +71,10 @@ export default function Home() {
         overlayMode="dark"
         tabs={expertiseTabs}
       />
+      <FFCyberSection />
       <PartnersSection />
       <ServicesSection />
       <PourquoiNnous />
-      <FFCyberSection />
       <CTASection />
     </div>
   );

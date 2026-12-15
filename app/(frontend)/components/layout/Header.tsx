@@ -288,7 +288,8 @@ export default function Header() {
                 width={180}
                 height={45}
                 className="h-10 w-auto object-contain transition-all duration-300 sm:h-12"
-                priority
+                loading="eager"
+                fetchPriority="high"
               />
             </Link>
 
